@@ -1,0 +1,20 @@
+{
+  "name": "llama_index_readers_confluence",
+  "package": "llama-index-readers-confluence",
+  "version": "1.0.0",
+  "title": "مكتبة llama_index_readers_confluence — مكتبة llama_index للغة APL للغة APL",
+  "description": "مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة llama_index.",
+  "entry": "llama_index_readers_confluence_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llama-index-readers-confluence"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llama_index_readers_confluence"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llama_index_readers_confluence"
+}
